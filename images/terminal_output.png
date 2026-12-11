@@ -1,0 +1,13 @@
+﻿Executing query: SELECT name, age, department WHERE age > 25 ORDER BY name
+
+name\tage\tdepartment
+----------------------------------------
+Alice\t30\tEngineering
+Charlie\t28\tEngineering
+Diana\t35\tHR
+Frank\t41\tEngineering
+Grace\t29\tHR
+Hank\t26\tEngineering
+Ivy\t33\tMarketing
+Jack\t27\tHR
+(8 rows returned)
